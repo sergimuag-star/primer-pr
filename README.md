@@ -7,7 +7,7 @@ Una calculadora de consola escrita en Python.
 - Suma de dos numeros
 - Resta de dos numeros
 - Multiplicacion de dos numeros
-- Divison de dos numeros
+- División de dos numeros
 
 ## Uso
 
